@@ -17,6 +17,7 @@ Hi, I'm **gOOvER** — a solo developer building and maintaining reliable self-h
 
 ### Featured Projects
 - **[`goover-dev/rcon-cli`](https://github.com/goover-dev/rcon-cli)** — Actively maintained Go 1.27 RCON, Telnet & WebRCON CLI client with multi-arch binaries and Debian 13 GHCR Docker images (`ghcr.io/goover-dev/rcon-cli:latest`).
+- **[`goover-dev/egg-converter-action`](https://github.com/goover-dev/egg-converter-action)** ([GitHub Marketplace](https://github.com/marketplace/actions/pelican-egg-converter-pterodactyl-calagopus)) — GitHub Action that automatically converts Pelican YAML eggs into Pterodactyl (`PTDL_v2`) and Calagopus JSON formats.
 - **Pelican & Pterodactyl Ecosystem** — Production-ready game server eggs, hardened Debian 13 Docker images, and automation tools under [`gOOvER`](https://github.com/gOOvER) & [`goover.dev`](https://goover.dev).
 - **Self-Hosted & Community Tools** — Modern self-hosted applications, Discord bots, and World of Warcraft AddOns.
 
